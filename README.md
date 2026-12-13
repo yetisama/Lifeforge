@@ -1,6 +1,6 @@
 # Lifeforge
 
-<p align="center"><b>Keyboard-first life counter for Magic: The Gathering Commander.</b></p>
+<p align="center"><b>The fastest way to track life in Magic: The Gathering Commander: just type.</b></p>
 
 <p align="center">
   <a href="https://github.com/yetisama/Lifeforge/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yetisama/Lifeforge?style=flat"></a>
